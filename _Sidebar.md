@@ -1,3 +1,3 @@
 Linked List
-+ Use
-+ Notes
++ [Use](https://github.com/kumar116/cs251/wiki/Use)
++ [Notes](https://github.com/kumar116/cs251/wiki/Notes)
